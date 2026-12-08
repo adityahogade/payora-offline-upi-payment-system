@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:302b63,100:00d4ff&height=220&section=header&text=PAYORA&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Offline%20Payment%20%7C%20Secure%20Mesh%20Networking&descAlignY=58&descSize=17&animation=fadeIn" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Payments+Without+Internet+Connectivity;Secure+Encrypted+Transaction+Transfer;Intelligent+Mesh+Networking;Reliable+Deferred+Settlement" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=19&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Payments+Without+Internet;Secure+Encrypted+Transactions;Intelligent+Mesh+Networking;Reliable+Deferred+Settlement" alt="Payora Animated Text" />
 
 <br/>
 
