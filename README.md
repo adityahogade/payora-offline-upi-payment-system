@@ -178,61 +178,6 @@ Payora/
 
 *The structure above represents the logical organization of the application. Adjust package and folder names to match your actual repository.*
 
-## Getting Started
-
-### Prerequisites
-
-- Java 17 or later
-- Maven (or the included Maven Wrapper)
-- Git
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/YOUR_USERNAME/payora-offline-upi-payment-system.git
-```
-
-### 2. Navigate to the Project
-
-```bash
-cd payora-offline-upi-payment-system
-```
-
-### 3. Build the Application
-
-Windows:
-
-```bash
-mvnw.cmd clean install
-```
-
-Linux / macOS:
-
-```bash
-./mvnw clean install
-```
-
-### 4. Run the Application
-
-Windows:
-
-```bash
-mvnw.cmd spring-boot:run
-```
-
-Linux / macOS:
-
-```bash
-./mvnw spring-boot:run
-```
-
-### 5. Open the Application
-
-Check the application startup logs and configuration for the server port, then open:
-
-```text
-http://localhost:8080
-```
 
 ## API Endpoints
 
